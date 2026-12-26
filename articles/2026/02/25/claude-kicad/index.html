@@ -22,7 +22,7 @@
   <meta property="og:url" content="https://netliststudio.com/articles/2026/02/25/claude-kicad/">
   <meta property="og:title" content="Claude + KiCad — Netlist Studio">
   <meta property="og:description" content="Claude + KiCad experiments">
-  <meta property="og:image" content="https://netliststudio.comhttps://storage.googleapis.com/netliststudio_static/img/articles/claude_plus_kicad.png">
+  <meta property="og:image" content="https://storage.googleapis.com/netliststudio_static/img/articles/claude_plus_kicad.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="https://storage.googleapis.com/netliststudio_static/img/logo.png">
   <link rel="stylesheet" href="https://storage.googleapis.com/netliststudio_static/css/pico.min.css">
@@ -77,21 +77,21 @@
   
   <div class="article-body">
     <p>After building the MCP server for the Keysight Oscilloscope, I thought it would be fun to experiment with giving Claude access to a KiCad PCB.</p>
-<h3>KiCad 9 API</h3>
+<h3 id="kicad-9-api">KiCad 9 API</h3>
 <p>KiCad Version 9 introduced a new socket-based API for controlling PCB design elements. It is designed to be more stable and better supported than the legacy Python based API, with schematic control planned for future releases. For an MCP server, this is the perfect interface.</p>
-<h3>The Goal</h3>
+<h3 id="the-goal">The Goal</h3>
 <p>KiCad has a rich plugin ecosystem, but I frequently encounter repetitive tasks that are too small to justify writing a dedicated script, but  too tedious to do manually.  I wanted to see if I could use a Claude prompt to handle those quick tasks like strange layout patterns or board audits that are too small to automate with a dedicated script.</p>
-<h3>The Test:</h3>
+<h3 id="the-test">The Test:</h3>
 <p>I created a board with 64 LEDs and asked Claude to arrange them in two concentric circles. The agent had to:<br />
 1. <strong>Analyze the board:</strong> Retrieve the <code>Edge.Cuts</code> geometry and identify all LED footprints.<br />
 2. <strong>Calculate the geometry:</strong> Determine the polar coordinates for two rings.<br />
 3. <strong>Execute the layout:</strong> Batch move the footprints into their final positions.</p>
 <p>Note: While KiCad 9 can do this via the <a href="https://docs.kicad.org/master/en/pcbnew/pcbnew.html#creating-arrays">GUI Array Tool</a>, the goal was to see how it handle a simple test.</p>
-<h3>The Result</h3>
+<h3 id="the-result">The Result</h3>
 <p>The result was correct, but the execution took about two minutes, which is a bit slower than I’d like. The bottleneck seems to be the planning phase where Claude interprets the layout. </p>
-<p>I found that for complex tasks, it’s better to ask Claude to write a Python script for the API rather than performing individual actions. It seems tobe more reliable at executing complex math within a script than trying to "think" through coordinates behind the scenes.</p>
-<p>Overall, while the Oscilloscope MCP feels it will be more useful in my workflow, I could see KiCad integration helpful for one-off tasks where you're too lazy to make a script.</p>
-<h3>The MCP Server</h3>
+<p>I found that for complex tasks, it’s better to ask Claude to write a Python script for the API rather than performing individual actions. It seems tobe more reliable at executing complex math within a script than trying to &ldquo;think&rdquo; through coordinates behind the scenes.</p>
+<p>Overall, while the Oscilloscope MCP feels it will be more useful in my workflow, I could see KiCad integration helpful for one-off tasks where you&rsquo;re too lazy to make a script.</p>
+<h3 id="the-mcp-server">The MCP Server</h3>
 <p>Here are the commands the tool supports:</p>
 <table>
 <thead>
@@ -171,7 +171,7 @@
 </tr>
 </tbody>
 </table>
-<h4>A Note on Token Usage</h4>
+<h4 id="a-note-on-token-usage">A Note on Token Usage</h4>
 <p>Commands  like <code>get_component_connections</code> can use <strong>a lot</strong> of tokens on even simple  boards. To keep things efficient, use the <code>reference_filter</code> to narrow your scope and rely on <code>get_board_info</code> for high level summaries.</p>
 <p><strong>Github:</strong> <a href="https://github.com/Netlist-Studio/kicad-mcp">https://github.com/Netlist-Studio/kicad-mcp</a></p>
 <p><strong>Demo</strong> <a href="https://www.youtube.com/shorts/931JnJHDEdY">https://www.youtube.com/shorts/931JnJHDEdY</a></p>
@@ -181,7 +181,7 @@
   
 
   <div class="hire-cta">
-    <p>Need help with firmware, hardware bring-up, PCB design, or small-volume PCB assembly? I'm available for freelance embedded work.</p>
+    <p>Need help with firmware, hardware bring-up, or PCB design? I'm available for freelance embedded work.</p>
     <a href="/contact/" class="btn">Get in touch</a>
   </div>
 
@@ -197,14 +197,14 @@
   "@type": "Article",
   "headline": "Claude + KiCad",
   "description": "Claude + KiCad experiments",
-  "image": ["https://netliststudio.comhttps://storage.googleapis.com/netliststudio_static/img/articles/claude_plus_kicad.png"],
+  "image": ["https://storage.googleapis.com/netliststudio_static/img/articles/claude_plus_kicad.png"],
   "datePublished": "2026-02-25T17:55:25+00:00",
   "url": "https://netliststudio.com/articles/2026/02/25/claude-kicad/",
   "author": {"@type": "Organization", "name": "Netlist Studio", "url": "https://netliststudio.com"},
   "publisher": {
     "@type": "Organization",
     "name": "Netlist Studio",
-    "logo": {"@type": "ImageObject", "url": "https://netliststudio.comhttps://storage.googleapis.com/netliststudio_static/img/logo.png"}
+    "logo": {"@type": "ImageObject", "url": "https://storage.googleapis.com/netliststudio_static/img/logo.png"}
   }
 }
 </script>

@@ -22,7 +22,7 @@
   <meta property="og:url" content="https://netliststudio.com/articles/2026/03/08/mcubin-open-source-inventory/">
   <meta property="og:title" content="MCUBin: Open Source Inventory for Makers — Netlist Studio">
   <meta property="og:description" content="A desktop inventory system for rapid electronic part cataloging via barcode scanner.">
-  <meta property="og:image" content="https://netliststudio.comhttps://storage.googleapis.com/netliststudio_static/img/articles/mcubin_main_image.png">
+  <meta property="og:image" content="https://storage.googleapis.com/netliststudio_static/img/articles/mcubin_main_image.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="https://storage.googleapis.com/netliststudio_static/img/logo.png">
   <link rel="stylesheet" href="https://storage.googleapis.com/netliststudio_static/css/pico.min.css">
@@ -76,11 +76,11 @@
 
   
   <div class="article-body">
-    <h3>The Problem</h3>
+    <h3 id="the-problem">The Problem</h3>
 <p>About once a year, I get so frustrated with the mountain of DigiKey bags swallowing my lab that I dedicate an entire day to nothing but cleaning up. Last year’s effort involved buying about 20 clear <a href="https://www.ikea.com/ca/en/p/samla-box-with-lid-transparent-s69440836/">Ikea SAMLA boxes</a> and 50 ESD-safe bins, which worked well. The challenge this year, however, is keeping track of stock, especially with multiple internal and external projects running simultaneously.</p>
 <p>There is no shortage of free and paid apps out there, but I was disappointed with most of what I saw. Everything has moved to web based tools that require spinning up Docker images or dealing with a dependency nightmare.</p>
-<p>The other issue is ease of use. Most tools don't seem to prioritize data entry, which is a major hurdle when you have hundreds of parts. While this is primarily a first-time setup problem, it’s still a pain. So, I decided to build my own while experimenting with agentic coding.</p>
-<h3>AI Coding</h3>
+<p>The other issue is ease of use. Most tools don&rsquo;t seem to prioritize data entry, which is a major hurdle when you have hundreds of parts. While this is primarily a first-time setup problem, it’s still a pain. So, I decided to build my own while experimenting with agentic coding.</p>
+<h3 id="ai-coding">AI Coding</h3>
 <p>Part of the promise of Gen AI is the ability for everyone to have their own highly customized software. I had Claude generate a detailed prompt that boiled down to:</p>
 <ul>
 <li><strong>Desktop app:</strong> Python + Qt + SQLite</li>
@@ -89,18 +89,18 @@
 <li><strong>Smart Entry:</strong> Details should be auto-filled using distributor APIs</li>
 </ul>
 <p>My first attempt at one-shotting the app produced a functional tool, but it required several UX changes, so I decided to iterate step-by-step. 5,000 lines of code, 23 commits, and 2 days later, I had an app I was happy with.</p>
-<h3>MCUBin: Simple Open Source Inventory</h3>
+<h3 id="mcubin-simple-open-source-inventory">MCUBin: Simple Open Source Inventory</h3>
 <p>The result is a lightweight app with a clean, table-based UI.</p>
-<p><img loading="lazy" alt="mcubin Parts Screen" src="https://storage.googleapis.com/netliststudio_static/img/articles/mcubin_parts_screen.png" /></p>
-<p>The "Add Part" dialog puts the most important fields at the top. Since Mouser static bags include these fields as barcodes, and each scan sends a newline, the focus automatically moves to the next text box. Once the quantity is entered, a part lookup is performed, and the entry can be saved instantly.</p>
-<p><img loading="lazy" alt="mcubin Add Part Screen" src="https://storage.googleapis.com/netliststudio_static/img/articles/mcubin_add_part_screen.png" /></p>
+<p><a class="img-link" href="https://storage.googleapis.com/netliststudio_static/img/articles/mcubin_parts_screen.png" target="_blank" rel="noopener"><img loading="lazy" alt="mcubin Parts Screen" src="https://storage.googleapis.com/netliststudio_static/img/articles/mcubin_parts_screen.png" /></a></p>
+<p>The &ldquo;Add Part&rdquo; dialog puts the most important fields at the top. Since Mouser static bags include these fields as barcodes, and each scan sends a newline, the focus automatically moves to the next text box. Once the quantity is entered, a part lookup is performed, and the entry can be saved instantly.</p>
+<p><a class="img-link" href="https://storage.googleapis.com/netliststudio_static/img/articles/mcubin_add_part_screen.png" target="_blank" rel="noopener"><img loading="lazy" alt="mcubin Add Part Screen" src="https://storage.googleapis.com/netliststudio_static/img/articles/mcubin_add_part_screen.png" /></a></p>
 <p>Things went so well with Claude that I decided to build a label editor too. Every field can be customized and the layout can be saved as a template.</p>
-<p><img loading="lazy" alt="mcubin Label Screen" src="https://storage.googleapis.com/netliststudio_static/img/articles/mcubin_label_screen.png" /></p>
-<h3>Conclusion</h3>
-<p>It’s extremely satisfying to create custom tools that I simply wouldn't have had the time to build without AI. Claude was able to implement features with minimal guidance, and the more I refined my requests, the better the results became. It's scary to think where we'll be in 1 year.</p>
+<p><a class="img-link" href="https://storage.googleapis.com/netliststudio_static/img/articles/mcubin_label_screen.png" target="_blank" rel="noopener"><img loading="lazy" alt="mcubin Label Screen" src="https://storage.googleapis.com/netliststudio_static/img/articles/mcubin_label_screen.png" /></a></p>
+<h3 id="conclusion">Conclusion</h3>
+<p>It’s extremely satisfying to create custom tools that I simply wouldn&rsquo;t have had the time to build without AI. Claude was able to implement features with minimal guidance, and the more I refined my requests, the better the results became. It&rsquo;s scary to think where we&rsquo;ll be in 1 year.</p>
 <p>However, there are downsides. It’s very easy to introduce bugs as the app grows in complexity. I also don’t have a good understanding of the overall architecture since I didn’t write the code myself. This is fine for internal tools, but I wouldn’t ship a commercial product built entirely this way.</p>
-<h3>The Code</h3>
-<p>Give it a try if you're interested.</p>
+<h3 id="the-code">The Code</h3>
+<p>Give it a try if you&rsquo;re interested.</p>
 <p><strong>GitHub Repository:</strong> <a href="https://github.com/Netlist-Studio/mcubin">Netlist-Studio/mcubin</a></p>
   </div>
   
@@ -117,7 +117,7 @@
   
 
   <div class="hire-cta">
-    <p>Need help with firmware, hardware bring-up, PCB design, or small-volume PCB assembly? I'm available for freelance embedded work.</p>
+    <p>Need help with firmware, hardware bring-up, or PCB design? I'm available for freelance embedded work.</p>
     <a href="/contact/" class="btn">Get in touch</a>
   </div>
 
@@ -133,14 +133,14 @@
   "@type": "Article",
   "headline": "MCUBin: Open Source Inventory for Makers",
   "description": "A desktop inventory system for rapid electronic part cataloging via barcode scanner.",
-  "image": ["https://netliststudio.comhttps://storage.googleapis.com/netliststudio_static/img/articles/mcubin_main_image.png"],
+  "image": ["https://storage.googleapis.com/netliststudio_static/img/articles/mcubin_main_image.png"],
   "datePublished": "2026-03-08T23:07:33+00:00",
   "url": "https://netliststudio.com/articles/2026/03/08/mcubin-open-source-inventory/",
   "author": {"@type": "Organization", "name": "Netlist Studio", "url": "https://netliststudio.com"},
   "publisher": {
     "@type": "Organization",
     "name": "Netlist Studio",
-    "logo": {"@type": "ImageObject", "url": "https://netliststudio.comhttps://storage.googleapis.com/netliststudio_static/img/logo.png"}
+    "logo": {"@type": "ImageObject", "url": "https://storage.googleapis.com/netliststudio_static/img/logo.png"}
   }
 }
 </script>

@@ -22,7 +22,7 @@
   <meta property="og:url" content="https://netliststudio.com/articles/2026/02/12/dut-hub-prototype-test-jig-v0-1/">
   <meta property="og:title" content="DUT Hub: A Prototype Test Jig Controller (V0.1) — Netlist Studio">
   <meta property="og:description" content="The DUT Hub is a 4-channel, open-source automated PCB test platform">
-  <meta property="og:image" content="https://netliststudio.comhttps://storage.googleapis.com/netliststudio_static/img/articles/dut_hub.png">
+  <meta property="og:image" content="https://storage.googleapis.com/netliststudio_static/img/articles/dut_hub.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="https://storage.googleapis.com/netliststudio_static/img/logo.png">
   <link rel="stylesheet" href="https://storage.googleapis.com/netliststudio_static/css/pico.min.css">
@@ -78,14 +78,14 @@
 
   
   <div class="article-body">
-    <p>If you’ve ever had to flash and verify a batch of PCBs by hand, you know how quickly the process becomes a bottleneck. While high-end factories use "bed of nails" fixtures that cost thousands of dollars, there isn't much of a middle ground for solo developers or small shops.</p>
+    <p>If you’ve ever had to flash and verify a batch of PCBs by hand, you know how quickly the process becomes a bottleneck. While high-end factories use &ldquo;bed of nails&rdquo; fixtures that cost thousands of dollars, there isn&rsquo;t much of a middle ground for solo developers or small shops.</p>
 <p>The DUT Hub (Device Under Test Hub) is my attempt to bridge that gap. It’s an open-source, 4-channel automated test solution designed to handle power control, flashing, and testing for four independent devices.</p>
-<h3>The Hardware</h3>
+<h3 id="the-hardware">The Hardware</h3>
 <p>The goal for V0.1 was to keep the BOM simple while maintaining maximum flexibility for different logic levels.</p>
 <p><strong>The Controller:</strong> I’m using a Raspberry Pi Pico as the primary interface. By taking advantage of its ability to expose multiple USB endpoints, I was able to create five independent serial ports. One for general control and one for each device under test. This approach allowed me to skip expensive dedicated USB-to-serial chips. Have you seen how expensive FTDI chips are?</p>
 <p><strong>The Tester Nodes:</strong> Each channel is powered by a Renesas RA4M1. I chose this specifically for its wide input voltage range (1.8V to 5V). This allows the hub to interface with a variety of target boards without needing external level shifters.</p>
-<h3>The Software</h3>
-<p>A simple command line interface is used to control each DUT. I've added commands to set/get GPIOs and read ADC channels. This is where the focus of the work will be going forward. </p>
+<h3 id="the-software">The Software</h3>
+<p>A simple command line interface is used to control each DUT. I&rsquo;ve added commands to set/get GPIOs and read ADC channels. This is where the focus of the work will be going forward. </p>
 <p>Checkout the video for live demo.</p>
   </div>
   
@@ -102,7 +102,7 @@
   
 
   <div class="hire-cta">
-    <p>Need help with firmware, hardware bring-up, PCB design, or small-volume PCB assembly? I'm available for freelance embedded work.</p>
+    <p>Need help with firmware, hardware bring-up, or PCB design? I'm available for freelance embedded work.</p>
     <a href="/contact/" class="btn">Get in touch</a>
   </div>
 
@@ -118,14 +118,14 @@
   "@type": "Article",
   "headline": "DUT Hub: A Prototype Test Jig Controller (V0.1)",
   "description": "The DUT Hub is a 4\u002Dchannel, open\u002Dsource automated PCB test platform",
-  "image": ["https://netliststudio.comhttps://storage.googleapis.com/netliststudio_static/img/articles/dut_hub.png"],
+  "image": ["https://storage.googleapis.com/netliststudio_static/img/articles/dut_hub.png"],
   "datePublished": "2026-02-12T06:51:25+00:00",
   "url": "https://netliststudio.com/articles/2026/02/12/dut-hub-prototype-test-jig-v0-1/",
   "author": {"@type": "Organization", "name": "Netlist Studio", "url": "https://netliststudio.com"},
   "publisher": {
     "@type": "Organization",
     "name": "Netlist Studio",
-    "logo": {"@type": "ImageObject", "url": "https://netliststudio.comhttps://storage.googleapis.com/netliststudio_static/img/logo.png"}
+    "logo": {"@type": "ImageObject", "url": "https://storage.googleapis.com/netliststudio_static/img/logo.png"}
   }
 }
 </script>

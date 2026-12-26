@@ -22,7 +22,7 @@
   <meta property="og:url" content="https://netliststudio.com/articles/2026/02/18/dut-hub-micropython-support/">
   <meta property="og:title" content="DUT Hub: Automating Hardware Testing with MicroPython — Netlist Studio">
   <meta property="og:description" content="MicroPython support + a prototype test jig for semi-automatic testing">
-  <meta property="og:image" content="https://netliststudio.comhttps://storage.googleapis.com/netliststudio_static/img/articles/dut_hub_fixture.jpg">
+  <meta property="og:image" content="https://storage.googleapis.com/netliststudio_static/img/articles/dut_hub_fixture.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="https://storage.googleapis.com/netliststudio_static/img/logo.png">
   <link rel="stylesheet" href="https://storage.googleapis.com/netliststudio_static/css/pico.min.css">
@@ -78,8 +78,8 @@
 
   
   <div class="article-body">
-    <h3>MicroPython Support</h3>
-<p>For this week I got MicroPython ported to the DUT Hub with the help of Claude. This makes creating and deploying test scripts much faster. It also opens up the possibility to run tests without a computer. The MicroPython test script can be uploaded to the device and run on boot. Some kind of user output is necessary for this so I'll consider adding a display output on the next revision. </p>
+    <h3 id="micropython-support">MicroPython Support</h3>
+<p>For this week I got MicroPython ported to the DUT Hub with the help of Claude. This makes creating and deploying test scripts much faster. It also opens up the possibility to run tests without a computer. The MicroPython test script can be uploaded to the device and run on boot. Some kind of user output is necessary for this so I&rsquo;ll consider adding a display output on the next revision. </p>
 <p>Here is a sample of the test framework that runs on the computer:</p>
 <div class="codehilite"><pre><span></span><code><span class="n">suite</span><span class="o">.</span><span class="n">add_test</span><span class="p">(</span><span class="n">LEDCurrentTest</span><span class="p">(</span>
     <span class="n">min_ma</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span>
@@ -120,11 +120,11 @@
 <span class="n">led</span><span class="o">.</span><span class="n">set_color</span><span class="p">{</span><span class="bp">self</span><span class="o">.</span><span class="n">color</span><span class="p">}</span>
 </code></pre></div>
 
-<h3>The Test Fixture</h3>
-<p>I also designed and built a simple test fixture with some spare parts I have from an ongoing CNC build. The goal was to get an idea what the end-to-end test procedure would feel like. Overall, I'm pretty happy with the outcome and would only change a few things:</p>
+<h3 id="the-test-fixture">The Test Fixture</h3>
+<p>I also designed and built a simple test fixture with some spare parts I have from an ongoing CNC build. The goal was to get an idea what the end-to-end test procedure would feel like. Overall, I&rsquo;m pretty happy with the outcome and would only change a few things:</p>
 <ol>
 <li>Use ESD safe materials</li>
-<li>Switch to standard 2020 aluminum extrusion since that's easier to find</li>
+<li>Switch to standard 2020 aluminum extrusion since that&rsquo;s easier to find</li>
 <li>Include a place, maybe underneath, to store the DUT Hub and other test electronics </li>
 </ol>
 <p>Checkout the video for live demo.</p>
@@ -143,7 +143,7 @@
   
 
   <div class="hire-cta">
-    <p>Need help with firmware, hardware bring-up, PCB design, or small-volume PCB assembly? I'm available for freelance embedded work.</p>
+    <p>Need help with firmware, hardware bring-up, or PCB design? I'm available for freelance embedded work.</p>
     <a href="/contact/" class="btn">Get in touch</a>
   </div>
 
@@ -159,14 +159,14 @@
   "@type": "Article",
   "headline": "DUT Hub: Automating Hardware Testing with MicroPython",
   "description": "MicroPython support + a prototype test jig for semi\u002Dautomatic testing",
-  "image": ["https://netliststudio.comhttps://storage.googleapis.com/netliststudio_static/img/articles/dut_hub_fixture.jpg"],
+  "image": ["https://storage.googleapis.com/netliststudio_static/img/articles/dut_hub_fixture.jpg"],
   "datePublished": "2026-02-18T20:28:43+00:00",
   "url": "https://netliststudio.com/articles/2026/02/18/dut-hub-micropython-support/",
   "author": {"@type": "Organization", "name": "Netlist Studio", "url": "https://netliststudio.com"},
   "publisher": {
     "@type": "Organization",
     "name": "Netlist Studio",
-    "logo": {"@type": "ImageObject", "url": "https://netliststudio.comhttps://storage.googleapis.com/netliststudio_static/img/logo.png"}
+    "logo": {"@type": "ImageObject", "url": "https://storage.googleapis.com/netliststudio_static/img/logo.png"}
   }
 }
 </script>
